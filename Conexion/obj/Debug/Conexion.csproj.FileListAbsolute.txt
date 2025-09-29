@@ -1,0 +1,9 @@
+C:\Users\Renzo\Desktop\Actividad2\Conexion\bin\Debug\Conexion.dll
+C:\Users\Renzo\Desktop\Actividad2\Conexion\bin\Debug\Conexion.pdb
+C:\Users\Renzo\Desktop\Actividad2\Conexion\bin\Debug\dominio.dll
+C:\Users\Renzo\Desktop\Actividad2\Conexion\bin\Debug\dominio.pdb
+C:\Users\Renzo\Desktop\Actividad2\Conexion\obj\Debug\Conexion.csproj.AssemblyReference.cache
+C:\Users\Renzo\Desktop\Actividad2\Conexion\obj\Debug\Conexion.csproj.CoreCompileInputs.cache
+C:\Users\Renzo\Desktop\Actividad2\Conexion\obj\Debug\Conexion.csproj.Up2Date
+C:\Users\Renzo\Desktop\Actividad2\Conexion\obj\Debug\Conexion.dll
+C:\Users\Renzo\Desktop\Actividad2\Conexion\obj\Debug\Conexion.pdb
